@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<archimate:model xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:archimate="http://www.archimatetool.com/archimate" name="Taller_2_Arq_Empresarial" id="id-608dd686f4dd4cd49f8e94b9d6529e97" version="5.0.0">
+  <folder name="Strategy" id="id-ca50dff595144ed9ac6c33a0ec151147" type="strategy">
+    <element xsi:type="archimate:Resource" name="Resource" id="id-1fdd1d6354d4458998a1587daf22da2f"/>
+    <element xsi:type="archimate:Resource" name="Resource" id="id-4472beb13071442191c071ba982830cc"/>
+    <element xsi:type="archimate:Resource" name="Resource (copy)" id="id-9261e40923cf4f948e7418b777825e53"/>
+    <element xsi:type="archimate:CourseOfAction" name="&lt;&lt;Mision>> Brindar Servicios Financieros Seguros, agiles e innovadores" id="id-b6fd368c799944c2a532278693b7901e"/>
+    <element xsi:type="archimate:CourseOfAction" name="&lt;&lt;Estrategia>> Modernizar las Plataformas de tecnologia" id="id-3aa956d563cd4f88ac2029f2a9aabfd1"/>
+    <element xsi:type="archimate:CourseOfAction" name="&lt;&lt;Estrategia>> Rediseñar el proceso de Originacion de Clientes usando Autoservicio, Automatizacion y Validacion del Riesgo" id="id-33b24a771d4543868271ab62e35e4f58"/>
+    <element xsi:type="archimate:CourseOfAction" name="&lt;&lt;Estrategia>> Implementar una Arquitectura Empresarial De Transformación Integral" id="id-bb2b24fe375c44f087227cd85252029c"/>
+    <element xsi:type="archimate:CourseOfAction" name="&lt;&lt;Estrategia>> Adoptar un core Bancario de nueva Generacion para proceso Criticos" id="id-22b69f17bbd74541b3fc9eceb33b3762"/>
+    <element xsi:type="archimate:CourseOfAction" name="&lt;&lt;Estrategia>> Crear nuevos Productos financieros Digitales al Segmento Joven" id="id-42ee6797056c41368666202969419210"/>
+    <element xsi:type="archimate:CourseOfAction" name="&lt;&lt;Tactica>> Implementar APIs para desacoplar e integrar sistemas" id="id-e252c91c9e624faa95471ca111b5dd4d"/>
+    <element xsi:type="archimate:CourseOfAction" name="&lt;&lt;Tactica>> Implementar un Motor de Decisiones para Evaluacion Automatica" id="id-da9c4ccd630a4a5e881723383a50ac26"/>
+    <element xsi:type="archimate:CourseOfAction" name="&lt;&lt;Tactica>> Usar tecnologias emergentes (ML/AI) para Calificaciones de Riesgo y Segmentacion" id="id-7d03d6a726374aa5a436133d8bb4f57a"/>
+    <element xsi:type="archimate:CourseOfAction" name="&lt;&lt;Tactica>> Redefinir la arquitectura de datos para mejorar trazabilidad, visibilidad y Control" id="id-90844b7dee0642d3a2abb39f691fd6e8"/>
+    <element xsi:type="archimate:CourseOfAction" name="&lt;&lt;Tactica>> Capacitar talento Humano en Tecnologia cloud y nuevas Plataformas Digitales" id="id-a80252112692492a9f0f747757aa8e01"/>
+    <element xsi:type="archimate:CourseOfAction" name="Curso de Accion" id="id-a247be7dc2344707b7328e49a5e18043"/>
+    <element xsi:type="archimate:CourseOfAction" name="&lt;&lt;Estrategia>> Modernizar las Plataformas de tecnologia (copy)" id="id-a791239fef384014becb68571e815807"/>
+    <element xsi:type="archimate:CourseOfAction" name="&lt;&lt;Estrategia>> Adoptar un core Bancario de nueva Generacion para proceso Criticos (copy)" id="id-71caa611f0ab43339a850f7ce86872b1"/>
+    <element xsi:type="archimate:CourseOfAction" name="&lt;&lt;Estrategia>> Rediseñar el proceso de Originacion de Clientes usando Autoservicio, Automatizacion y Validacion del Riesgo (copy)" id="id-f679c0a5675d4291a0f8535557ed6ab8"/>
+    <element xsi:type="archimate:CourseOfAction" name="&lt;&lt;Tactica>> Implementar APIs para desacoplar e integrar sistemas (copy)" id="id-81cb472b150e448c95b1bfddc25cfc9b"/>
+    <element xsi:type="archimate:CourseOfAction" name="&lt;&lt;Tactica>> Implementar un Motor de Decisiones para Evaluacion Automatica (copy)" id="id-b9a008c0e65a4da5a407f0c928dc2a2c"/>
+    <element xsi:type="archimate:CourseOfAction" name="&lt;&lt;Tactica>> Redefinir la arquitectura de datos para mejorar trazabilidad, visibilidad y Control (copy)" id="id-bd7c18a5524345f184a6f69946c3ffee"/>
+    <element xsi:type="archimate:CourseOfAction" name="&lt;&lt;Mision>> Brindar Servicios Financieros Seguros, agiles e innovadores (copy)" id="id-33c7788a1f2848a2ac2a965c24eb536e"/>
+    <element xsi:type="archimate:CourseOfAction" name="&lt;&lt;Estrategia>> Modernizar las Plataformas de tecnologia (copy)" id="id-286e7290ce2343dcbbb844d677341b99"/>
+    <element xsi:type="archimate:CourseOfAction" name="&lt;&lt;Estrategia>> Adoptar un core Bancario de nueva Generacion para proceso Criticos (copy)" id="id-dc393cbecf134e76a755ec3c484ead69"/>
+    <element xsi:type="archimate:CourseOfAction" name="&lt;&lt;Estrategia>> Rediseñar el proceso de Originacion de Clientes usando Autoservicio, Automatizacion y Validacion del Riesgo (copy)" id="id-97ed62a0ae794f9e8a89b31fcaa6fe47"/>
+    <element xsi:type="archimate:CourseOfAction" name="&lt;&lt;Tactica>> Implementar APIs para desacoplar e integrar sistemas (copy)" id="id-24633e42866549009fd5ab89158ef311"/>
+    <element xsi:type="archimate:CourseOfAction" name="&lt;&lt;Tactica>> Implementar un Motor de Decisiones para Evaluacion Automatica (copy)" id="id-0d9a1a7e270f438083ba3cc75e440a2c"/>
+    <element xsi:type="archimate:CourseOfAction" name="&lt;&lt;Tactica>> Redefinir la arquitectura de datos para mejorar trazabilidad, visibilidad y Control (copy)" id="id-f36c2c917dbb428fbb517a4fa206b61f"/>
+    <element xsi:type="archimate:CourseOfAction" name="&lt;&lt;Mision>> Brindar Servicios Financieros Seguros, agiles e innovadores (copy)" id="id-452941759de0407a91346cddfdb4eaf3"/>
+    <element xsi:type="archimate:CourseOfAction" name="&lt;&lt;Estrategia>> Modernizar las Plataformas de tecnologia (copy)" id="id-503eba93d2404871874305a6dcb43578"/>
+    <element xsi:type="archimate:CourseOfAction" name="&lt;&lt;Estrategia>> Adoptar un core Bancario de nueva Generacion para proceso Criticos (copy)" id="id-c1927bb5124b4f95a78c2eed817a3441"/>
+    <element xsi:type="archimate:CourseOfAction" name="&lt;&lt;Estrategia>> Rediseñar el proceso de Originacion de Clientes usando Autoservicio, Automatizacion y Validacion del Riesgo (copy)" id="id-6fbea75cef3f4431b0a9cdedef86c63f"/>
+    <element xsi:type="archimate:CourseOfAction" name="&lt;&lt;Tactica>> Implementar APIs para desacoplar e integrar sistemas (copy)" id="id-9fa4b985ecd94d0ab7e79ff96255ed8d"/>
+    <element xsi:type="archimate:CourseOfAction" name="&lt;&lt;Tactica>> Implementar un Motor de Decisiones para Evaluacion Automatica (copy)" id="id-062cc38148ca4028a5efd20273787346"/>
+    <element xsi:type="archimate:CourseOfAction" name="&lt;&lt;Tactica>> Redefinir la arquitectura de datos para mejorar trazabilidad, visibilidad y Control (copy)" id="id-e8a7c4d3e58c469c8dca86e28db3bec0"/>
+  </folder>
+  <folder name="Business" id="id-179b72cb506e41cda44daa3bccac1d14" type="business">
+    <element xsi:type="archimate:BusinessActor" name="Business Actor" id="id-ea2fa091de5843f9bab24bc750485b0c"/>
+    <element xsi:type="archimate:BusinessActor" name="Business Actor" id="id-49049c0466d94623afc843aaaead643e"/>
+    <element xsi:type="archimate:BusinessRole" name="Business Role" id="id-b94df31871c84e14b3cd4cdd6f410cdc"/>
+    <element xsi:type="archimate:BusinessActor" name="Business Actor (copy)" id="id-e651bfb53109469eb2eed0c81d258401"/>
+    <element xsi:type="archimate:BusinessRole" name="Business Role (copy)" id="id-133279fed0b24e9d832e506d762c54dd"/>
+    <element xsi:type="archimate:BusinessActor" name="&lt;&lt;Unidad Organizacional>> The Bank" id="id-55e0ed4d800749eaab729ec6b5113696"/>
+    <element xsi:type="archimate:BusinessActor" name="&lt;&lt;Unidad Organizacional>> The Bank (copy)" id="id-3152a1220481435ca3abb0778bb11723"/>
+    <element xsi:type="archimate:BusinessProcess" name="&lt;&lt;Proceso de Negocio>> Implementar Arquitectura Empresarial de Transformacion Integral y Digital" id="id-a6a4ccc38c2c4d6ba11030bf19e395dc"/>
+    <element xsi:type="archimate:BusinessObject" name="&lt;&lt;Objetivo de Negocio>> Incrementar la Lealtad y Preferencia de los Clientes" id="id-6cacbf95a3c34a4c851a3f6784aaefb1"/>
+  </folder>
+  <folder name="Application" id="id-7588317af0b64f15b38d3e48fd40626c" type="application">
+    <element xsi:type="archimate:ApplicationService" name="Application Service" id="id-ac0dc9452b244d2eb07a12a0fc93e3af"/>
+  </folder>
+  <folder name="Technology &amp; Physical" id="id-978554f6a1604575a843d48a32efe113" type="technology"/>
+  <folder name="Motivation" id="id-65793db2cd504892b27e5ce1c82a9727" type="motivation">
+    <element xsi:type="archimate:Requirement" name="Requirement" id="id-58412333994b4acc99ab5737097856cc"/>
+    <element xsi:type="archimate:Assessment" name="&lt;&lt;Evaluacion>> Plataformas actuales estan obsoletas y acopladas" id="id-e7fe415860fb49dd826f179191c5e8ef"/>
+    <element xsi:type="archimate:Goal" name="&lt;&lt;Meta>> Incrementar la Lealtad y Preferencia de los clientes" id="id-635e1d231f7d43769d8d8e2aedc69fe1"/>
+    <element xsi:type="archimate:Goal" name="&lt;&lt;Vision>> Ser el banco lider del Pais para el 2028" id="id-1be89ad339264e0fbf500009f5abfcec"/>
+    <element xsi:type="archimate:Goal" name="&lt;&lt;Meta>> Aumentar la participacion en el Segmento de clientes Jovenes" id="id-0a0252c5b7024ba89c6ea16d40ffbab3"/>
+    <element xsi:type="archimate:Goal" name="&lt;&lt;Meta>> Reducir los niveles de Morosidad y Actividades ilicitas" id="id-71ead2857a2543f8a3c61bd186f70c1b"/>
+    <element xsi:type="archimate:Goal" name="&lt;&lt;Meta>> Aumentar la Eficiencia operativa mediantes estandarizacion y Automatizacion de procesos." id="id-9f41f8745afd40468d451fbccaf56af5"/>
+    <element xsi:type="archimate:Goal" name="&lt;&lt;Meta>> Garantizar la disponibilidad y Escalabilidad de los Servicios Digitales" id="id-fbf583c3673a4e40b6d80679d30ab941"/>
+    <element xsi:type="archimate:Driver" name="&lt;&lt;Influenciador>> Sistemas Legados Monolitos" id="id-2c85c6aca4ab468aa22d172fa2b46839"/>
+    <element xsi:type="archimate:Driver" name="&lt;&lt;Influenciador>> Regulaciones mas estrictas en Control de Riesgo operativo y Financiero" id="id-13a8f458e3b146f2abb0d13e682fc2cf"/>
+    <element xsi:type="archimate:Driver" name="&lt;&lt;Influenciador>> Avance competitivo de FinTechs y NeoBancos" id="id-47a40eccea7344ccb4866cfe51ca8fa4"/>
+    <element xsi:type="archimate:Driver" id="id-e9e698b00b79403dbabd938acba6dc84"/>
+    <element xsi:type="archimate:Driver" name="&lt;&lt;Influenciador>> Obsolescencia tecnologica de los Sistemas legados" id="id-7b058733f2b74eaf88518e425c598145"/>
+    <element xsi:type="archimate:Assessment" name="&lt;&lt;Evaluacion>> Validacion de Riesgos actuales manuales y poco precisos y costosos" id="id-64ea961166b24afba8497008c15270ab"/>
+    <element xsi:type="archimate:Assessment" name="&lt;&lt;Evaluacion>> Existe alinacion de la Alta Direccion para Impulsar la Modernizacion" id="id-da3e2faca428427ea529c9ea111fa345"/>
+    <element xsi:type="archimate:Assessment" name="&lt;&lt;Evaluacion>> The Bank necesita adoptar un enfoque mas Agil, seguro y Centrado en el Cliente" id="id-264bd41e9ca240d095df1b67a1f411d3"/>
+    <element xsi:type="archimate:Principle" name="&lt;&lt;Politica>> Todo Producto Financiero debe ser Digitalizado" id="id-3a4027d1df33498980214ba636154fd8"/>
+    <element xsi:type="archimate:Constraint" name="&lt;&lt;Regla>> Salida a Produccion de los productos deben operar por canales Digitales" id="id-b63bb9cdd432441999d73059b6903f09"/>
+    <element xsi:type="archimate:Goal" name="&lt;&lt;Objetivo>> Migrar El Core Bancario" id="id-d6a958237e8547ba938ea5e567323a81"/>
+    <element xsi:type="archimate:Principle" name="&lt;&lt;Politica>> Todo Producto Financiero debe ser Digitalizado (copy)" id="id-e3c0f5fafa794412bfd4268e5e7e973e"/>
+    <element xsi:type="archimate:Principle" name="&lt;&lt;Politica>> Las validaciones para toma de Decisiones deben validarse de Forma Automatica" id="id-1638528ffc154005a5cac3633852aecf"/>
+    <element xsi:type="archimate:Constraint" name="&lt;&lt;Regla>> Motores de Decisiones deben poder Parametrizarse en Cualquier momento" id="id-73c403e1ce3c42bbac329ab7d73798d8"/>
+    <element xsi:type="archimate:Principle" name="&lt;&lt;Politica>> Todos los procesos criticos del Banco deben ser Migrados al Core de Nueva Generacion" id="id-aaa642c7a17f4d259c2dfc1818b4953b"/>
+    <element xsi:type="archimate:Constraint" name="&lt;&lt;Regla>> Cada nuevo desarrollo debe ser diseñado nativamente para el Core Bancario" id="id-b91f5a157aa141639b0d62f0f48b212a"/>
+    <element xsi:type="archimate:Principle" name="&lt;&lt;Politica>> Todo Producto Financiero debe ser Digitalizado (copy)" id="id-2c3151dd51a543899380c103c7c6d3f0"/>
+    <element xsi:type="archimate:Constraint" name="&lt;&lt;Regla>> Salida a Produccion de los productos deben operar por canales Digitales (copy)" id="id-079ea8ccefe34092bbf7039becc4790a"/>
+    <element xsi:type="archimate:Principle" name="&lt;&lt;Politica>> Las validaciones para toma de Decisiones deben validarse de Forma Automatica (copy)" id="id-2ba699e582124e82b105883d3d8bc466"/>
+    <element xsi:type="archimate:Constraint" name="&lt;&lt;Regla>> Motores de Decisiones deben poder Parametrizarse en Cualquier momento (copy)" id="id-c7be734c53ea4ec7807679c67abffed7"/>
+    <element xsi:type="archimate:Principle" name="&lt;&lt;Politica>> Todos los procesos criticos del Banco deben ser Migrados al Core de Nueva Generacion (copy)" id="id-d875453ba70942108c2658b557d96b9d"/>
+    <element xsi:type="archimate:Constraint" name="&lt;&lt;Regla>> Cada nuevo desarrollo debe ser diseñado nativamente para el Core Bancario (copy)" id="id-6e0e4ce8664b4bcca17e2994f6d98d7f"/>
+    <element xsi:type="archimate:Goal" name="&lt;&lt;Objetivo>> Integrar Plataformas de Autoservicio onnicanal" id="id-57868b3d6649443ba8a19c85f9922585"/>
+    <element xsi:type="archimate:Goal" name="&lt;&lt;Objetivo>> Diseñar Productos y Servicios para Segmento de Jovenes" id="id-1f21c626532041a79d0d7367bc6fdcde"/>
+    <element xsi:type="archimate:Goal" name="&lt;&lt;Objetivo>> Migrar El Core Bancario (copy)" id="id-e72fb35fe74c4637bc1c24c23df2b653"/>
+    <element xsi:type="archimate:Goal" name="&lt;&lt;Meta>> Garantizar la disponibilidad y Escalabilidad de los Servicios Digitales (copy)" id="id-2354b5edb6114a2e8e46a1bd4391c1b2"/>
+    <element xsi:type="archimate:Goal" name="&lt;&lt;Meta>> Aumentar la Eficiencia operativa mediantes estandarizacion y Automatizacion de procesos. (copy)" id="id-9e38e8e5c79842f38f6611b032249735"/>
+    <element xsi:type="archimate:Goal" name="&lt;&lt;Objetivo>> Integrar Plataformas de Autoservicio onnicanal (copy)" id="id-2c286b5767704cc884b61a5735991f67"/>
+    <element xsi:type="archimate:Goal" name="&lt;&lt;Meta>> Aumentar la participacion en el Segmento de clientes Jovenes (copy)" id="id-803e4c3a131d4bf7b5710f27900c9a67"/>
+    <element xsi:type="archimate:Goal" name="&lt;&lt;Objetivo>> Diseñar Productos y Servicios para Segmento de Jovenes (copy)" id="id-e7dc4580d225481f8b3f5d189b959c52"/>
+    <element xsi:type="archimate:Goal" name="&lt;&lt;Vision>> Ser el banco lider del Pais para el 2028 (copy)" id="id-e3d91701097146f88368bf4db031ad73"/>
+    <element xsi:type="archimate:Assessment" name="&lt;&lt;Evaluacion>> Plataformas actuales estan obsoletas y acopladas (copy)" id="id-8790dfe49b6944f59c384d47f5a082b1"/>
+    <element xsi:type="archimate:Assessment" name="&lt;&lt;Evaluacion>> Validacion de Riesgos actuales manuales y poco precisos y costosos (copy)" id="id-52a63b8aec94401d917fd7d3a67ab6a3"/>
+    <element xsi:type="archimate:Assessment" name="&lt;&lt;Evaluacion>> Existe alinacion de la Alta Direccion para Impulsar la Modernizacion (copy)" id="id-1b252964bc7841e8b29169378bcae3c5"/>
+    <element xsi:type="archimate:Assessment" name="&lt;&lt;Evaluacion>> The Bank necesita adoptar un enfoque mas Agil, seguro y Centrado en el Cliente (copy)" id="id-252d8049a6bf4c1ebc8f14950d63d0e6"/>
+    <element xsi:type="archimate:Principle" name="&lt;&lt;Politica>> Todo Producto Financiero debe ser Digitalizado (copy)" id="id-71a633fdee0b4bc1ab8f5ccf941a0107"/>
+    <element xsi:type="archimate:Constraint" name="&lt;&lt;Regla>> Salida a Produccion de los productos deben operar por canales Digitales (copy)" id="id-4df4c88b8d4c4bff934fd79cc8aa2849"/>
+    <element xsi:type="archimate:Principle" name="&lt;&lt;Politica>> Las validaciones para toma de Decisiones deben validarse de Forma Automatica (copy)" id="id-b04e9239b44747ddbe6a28ceefcf8c01"/>
+    <element xsi:type="archimate:Constraint" name="&lt;&lt;Regla>> Motores de Decisiones deben poder Parametrizarse en Cualquier momento (copy)" id="id-0144f711e87d4de5bc097bcb54f68287"/>
+    <element xsi:type="archimate:Principle" name="&lt;&lt;Politica>> Todos los procesos criticos del Banco deben ser Migrados al Core de Nueva Generacion (copy)" id="id-dfbdd5d095d24958bddc0e213e64970b"/>
+    <element xsi:type="archimate:Constraint" name="&lt;&lt;Regla>> Cada nuevo desarrollo debe ser diseñado nativamente para el Core Bancario (copy)" id="id-e35da80fa12949819c2e1f7f65d19647"/>
+    <element xsi:type="archimate:Driver" name="&lt;&lt;Influenciador>> Alta demanda en Canales Fisicos (ATM, CB)" id="id-5d2b740faeb347ff98ceade2e6c06616"/>
+    <element xsi:type="archimate:Driver" name="&lt;&lt;Influenciador>> Recursos limitados con conocimiento en nuevas Tecnologias" id="id-319ced9a066b412c85cc6cc50ae202b5"/>
+    <element xsi:type="archimate:Driver" name="&lt;&lt;Influenciador>> Cutura de The Bank favorable a la Innovacion" id="id-1d2d2c33e1f9460daafc042ffa70e7f7"/>
+  </folder>
+  <folder name="Implementation &amp; Migration" id="id-d507994c8b934d8fa59e9af7ac638035" type="implementation_migration"/>
+  <folder name="Other" id="id-aa512a1cfbb642c9955cae4e3ba4bce4" type="other">
+    <element xsi:type="archimate:Grouping" name="Grouping" id="id-e819e62e43e64e0aa5c7238cd0aa5173"/>
+  </folder>
+  <folder name="Relations" id="id-0866e7d088d64ddbabff67c010655537" type="relations">
+    <element xsi:type="archimate:RealizationRelationship" id="id-b9501066b8ba4e5ba497dc76bb34d370" source="id-b6fd368c799944c2a532278693b7901e" target="id-1be89ad339264e0fbf500009f5abfcec"/>
+    <element xsi:type="archimate:ServingRelationship" id="id-19b875a7bbc34efc9d2a0d799cffa3be" source="id-55e0ed4d800749eaab729ec6b5113696" target="id-55e0ed4d800749eaab729ec6b5113696"/>
+    <element xsi:type="archimate:RealizationRelationship" id="id-aa76e17a238942158dbee74c3c15cfec" source="id-55e0ed4d800749eaab729ec6b5113696" target="id-1be89ad339264e0fbf500009f5abfcec"/>
+    <element xsi:type="archimate:AssociationRelationship" id="id-7ff6fcc3b4cc4ed49c470664164f93bf" source="id-55e0ed4d800749eaab729ec6b5113696" target="id-1be89ad339264e0fbf500009f5abfcec"/>
+    <element xsi:type="archimate:ServingRelationship" id="id-be3b8074e53b4659b57331371199f18f" source="id-bb2b24fe375c44f087227cd85252029c" target="id-b6fd368c799944c2a532278693b7901e"/>
+    <element xsi:type="archimate:ServingRelationship" id="id-75830b48306f4a389075156b5bb5881b" source="id-33b24a771d4543868271ab62e35e4f58" target="id-b6fd368c799944c2a532278693b7901e"/>
+    <element xsi:type="archimate:ServingRelationship" id="id-9e41e23d8f784b1ea58136a3fbc57c3d" source="id-22b69f17bbd74541b3fc9eceb33b3762" target="id-b6fd368c799944c2a532278693b7901e"/>
+    <element xsi:type="archimate:RealizationRelationship" id="id-642a3c261a004dfb861fdd8db7872a6c" source="id-bb2b24fe375c44f087227cd85252029c" target="id-fbf583c3673a4e40b6d80679d30ab941"/>
+    <element xsi:type="archimate:SpecializationRelationship" id="id-189ac597cf5d4d80ab3d067393102e6f" source="id-0a0252c5b7024ba89c6ea16d40ffbab3" target="id-1be89ad339264e0fbf500009f5abfcec"/>
+    <element xsi:type="archimate:SpecializationRelationship" id="id-9db59506d9c44362a10cf672d1b69611" source="id-9f41f8745afd40468d451fbccaf56af5" target="id-1be89ad339264e0fbf500009f5abfcec"/>
+    <element xsi:type="archimate:SpecializationRelationship" id="id-d97e449d494c4e1ea46d7444e8ca98e8" source="id-635e1d231f7d43769d8d8e2aedc69fe1" target="id-1be89ad339264e0fbf500009f5abfcec"/>
+    <element xsi:type="archimate:InfluenceRelationship" id="id-5173e08c9f40438db062a33330c3a677" source="id-0a0252c5b7024ba89c6ea16d40ffbab3" target="id-1be89ad339264e0fbf500009f5abfcec"/>
+    <element xsi:type="archimate:InfluenceRelationship" id="id-3ff09c149757429590cc5c72161d56ad" source="id-9f41f8745afd40468d451fbccaf56af5" target="id-1be89ad339264e0fbf500009f5abfcec"/>
+    <element xsi:type="archimate:InfluenceRelationship" id="id-2ccb4ea0140c4b8b8f4ca3a3e1b8f519" source="id-635e1d231f7d43769d8d8e2aedc69fe1" target="id-1be89ad339264e0fbf500009f5abfcec"/>
+    <element xsi:type="archimate:InfluenceRelationship" id="id-7aa0e0f2d6144feb89f048a829b0610e" source="id-71ead2857a2543f8a3c61bd186f70c1b" target="id-1be89ad339264e0fbf500009f5abfcec"/>
+    <element xsi:type="archimate:InfluenceRelationship" id="id-477b1f10e2634965935d9f9a6c1b981a" source="id-fbf583c3673a4e40b6d80679d30ab941" target="id-1be89ad339264e0fbf500009f5abfcec"/>
+    <element xsi:type="archimate:RealizationRelationship" id="id-1fa7920f1c7e45598c462e33bd047804" source="id-3aa956d563cd4f88ac2029f2a9aabfd1" target="id-fbf583c3673a4e40b6d80679d30ab941"/>
+    <element xsi:type="archimate:ServingRelationship" id="id-0eed9984522f4447951f7bf3bed7dfa6" source="id-3aa956d563cd4f88ac2029f2a9aabfd1" target="id-b6fd368c799944c2a532278693b7901e"/>
+    <element xsi:type="archimate:InfluenceRelationship" id="id-0f62c78c547d4884b090e44c30e957da" source="id-d6a958237e8547ba938ea5e567323a81" target="id-fbf583c3673a4e40b6d80679d30ab941"/>
+    <element xsi:type="archimate:ServingRelationship" id="id-fe33d4f26291480dbdb82b3699316880" source="id-e252c91c9e624faa95471ca111b5dd4d" target="id-3aa956d563cd4f88ac2029f2a9aabfd1"/>
+    <element xsi:type="archimate:ServingRelationship" id="id-6f369045dd25435a846ee471c121af23" source="id-da9c4ccd630a4a5e881723383a50ac26" target="id-33b24a771d4543868271ab62e35e4f58"/>
+    <element xsi:type="archimate:ServingRelationship" id="id-30d383d329ae4bdcb978971f32a316f1" source="id-90844b7dee0642d3a2abb39f691fd6e8" target="id-22b69f17bbd74541b3fc9eceb33b3762"/>
+    <element xsi:type="archimate:ServingRelationship" id="id-4c5e17f9a1664de89ad80af996964562" source="id-bd7c18a5524345f184a6f69946c3ffee" target="id-71caa611f0ab43339a850f7ce86872b1"/>
+    <element xsi:type="archimate:ServingRelationship" id="id-2baede9aa26c43e4bd994f3126160435" source="id-81cb472b150e448c95b1bfddc25cfc9b" target="id-a791239fef384014becb68571e815807"/>
+    <element xsi:type="archimate:ServingRelationship" id="id-7a76fee6a22a4db1a431d2ab2ca4d037" source="id-b9a008c0e65a4da5a407f0c928dc2a2c" target="id-f679c0a5675d4291a0f8535557ed6ab8"/>
+    <element xsi:type="archimate:SpecializationRelationship" id="id-a9a1c0ca3d044649a618a55c2da95c2c" source="id-3a4027d1df33498980214ba636154fd8" target="id-3a4027d1df33498980214ba636154fd8"/>
+    <element xsi:type="archimate:RealizationRelationship" id="id-2e1b987fa8f44178a8b4fd37c3bfc38a" source="id-b63bb9cdd432441999d73059b6903f09" target="id-3a4027d1df33498980214ba636154fd8"/>
+    <element xsi:type="archimate:RealizationRelationship" id="id-8282f0cbccd942c68d3c0b6920566ebe" source="id-73c403e1ce3c42bbac329ab7d73798d8" target="id-1638528ffc154005a5cac3633852aecf"/>
+    <element xsi:type="archimate:RealizationRelationship" id="id-21b1fc47b9ff41248051a564ce053383" source="id-b91f5a157aa141639b0d62f0f48b212a" target="id-aaa642c7a17f4d259c2dfc1818b4953b"/>
+    <element xsi:type="archimate:ServingRelationship" id="id-929544b000b146f3859843fb8668d43d" source="id-24633e42866549009fd5ab89158ef311" target="id-286e7290ce2343dcbbb844d677341b99"/>
+    <element xsi:type="archimate:ServingRelationship" id="id-51556f08711a48128e7e34a0316ec26e" source="id-0d9a1a7e270f438083ba3cc75e440a2c" target="id-97ed62a0ae794f9e8a89b31fcaa6fe47"/>
+    <element xsi:type="archimate:RealizationRelationship" id="id-fb26bd09d6ad40328a441fd7efaa6fb8" source="id-c7be734c53ea4ec7807679c67abffed7" target="id-2ba699e582124e82b105883d3d8bc466"/>
+    <element xsi:type="archimate:ServingRelationship" id="id-c3236518184342b69948d470b7d187c0" source="id-f36c2c917dbb428fbb517a4fa206b61f" target="id-dc393cbecf134e76a755ec3c484ead69"/>
+    <element xsi:type="archimate:RealizationRelationship" id="id-ec9d2b15d25642548d37ac13c3d9537d" source="id-079ea8ccefe34092bbf7039becc4790a" target="id-2c3151dd51a543899380c103c7c6d3f0"/>
+    <element xsi:type="archimate:RealizationRelationship" id="id-0e72c4f41f684cfaad9c661f08f06d17" source="id-6e0e4ce8664b4bcca17e2994f6d98d7f" target="id-d875453ba70942108c2658b557d96b9d"/>
+    <element xsi:type="archimate:InfluenceRelationship" id="id-10b8389364b547c58ee5d0923492139c" source="id-d6a958237e8547ba938ea5e567323a81" target="id-9f41f8745afd40468d451fbccaf56af5"/>
+    <element xsi:type="archimate:InfluenceRelationship" id="id-14d2be0c8ea44b3f8ce50c66e7cc4ad6" source="id-57868b3d6649443ba8a19c85f9922585" target="id-9f41f8745afd40468d451fbccaf56af5"/>
+    <element xsi:type="archimate:InfluenceRelationship" id="id-0f347a9593544cd391e3764bdcb35814" source="id-1f21c626532041a79d0d7367bc6fdcde" target="id-0a0252c5b7024ba89c6ea16d40ffbab3"/>
+    <element xsi:type="archimate:InfluenceRelationship" id="id-a7a30c0d14ec4f53bdf653671681e8ad" source="id-2c286b5767704cc884b61a5735991f67" target="id-9e38e8e5c79842f38f6611b032249735"/>
+    <element xsi:type="archimate:InfluenceRelationship" id="id-0f75500ae2394b0783cae896998cbf0d" source="id-e7dc4580d225481f8b3f5d189b959c52" target="id-803e4c3a131d4bf7b5710f27900c9a67"/>
+    <element xsi:type="archimate:InfluenceRelationship" id="id-ab81f732581b4cbb9d3c5515cf167876" source="id-e72fb35fe74c4637bc1c24c23df2b653" target="id-2354b5edb6114a2e8e46a1bd4391c1b2"/>
+    <element xsi:type="archimate:InfluenceRelationship" id="id-c836597044d44256983f0d93019981eb" source="id-e72fb35fe74c4637bc1c24c23df2b653" target="id-9e38e8e5c79842f38f6611b032249735"/>
+    <element xsi:type="archimate:ServingRelationship" id="id-9b19cfb136414c8c84b87778039c7ad5" source="id-9fa4b985ecd94d0ab7e79ff96255ed8d" target="id-503eba93d2404871874305a6dcb43578"/>
+    <element xsi:type="archimate:ServingRelationship" id="id-06ee50204cdf431db2fa56dce0b195fd" source="id-062cc38148ca4028a5efd20273787346" target="id-6fbea75cef3f4431b0a9cdedef86c63f"/>
+    <element xsi:type="archimate:RealizationRelationship" id="id-8c0aaa2a30dd4a738fd2d21909d9266b" source="id-0144f711e87d4de5bc097bcb54f68287" target="id-b04e9239b44747ddbe6a28ceefcf8c01"/>
+    <element xsi:type="archimate:ServingRelationship" id="id-d695d57d6ad94c8bb51e4a9757d7d97e" source="id-e8a7c4d3e58c469c8dca86e28db3bec0" target="id-c1927bb5124b4f95a78c2eed817a3441"/>
+    <element xsi:type="archimate:RealizationRelationship" id="id-4289d2ac889245c1990d14dbab5494b8" source="id-4df4c88b8d4c4bff934fd79cc8aa2849" target="id-71a633fdee0b4bc1ab8f5ccf941a0107"/>
+    <element xsi:type="archimate:RealizationRelationship" id="id-8ac4a8a0aa59412a9c2993bba913a760" source="id-e35da80fa12949819c2e1f7f65d19647" target="id-dfbdd5d095d24958bddc0e213e64970b"/>
+    <element xsi:type="archimate:AssociationRelationship" id="id-7252831a5b3c443c8f4028a93b536896" source="id-6cacbf95a3c34a4c851a3f6784aaefb1" target="id-b63bb9cdd432441999d73059b6903f09"/>
+  </folder>
+  <folder name="Views" id="id-c1015aabeb134dd084862b9a86b3c250" type="diagrams">
+    <element xsi:type="archimate:ArchimateDiagramModel" name="Default View" id="id-0c7cc127c70c406ea2569ffa99a3dae4">
+      <child xsi:type="archimate:Group" id="id-bdc70c171a3c46efaf7d69637b50358b" name="Medios" targetConnections="id-ef2037d8859544b78ca937ec8bec2630" textAlignment="1">
+        <bounds x="706" y="12" width="687" height="696"/>
+        <sourceConnection id="id-75052291179143f8b4a4e572b32be2aa" source="id-bdc70c171a3c46efaf7d69637b50358b" target="id-26aa23072ca9401f9401811ef775ec8c"/>
+        <sourceConnection id="id-c35080dc52b04ad9912fb2ab9c490cb8" source="id-bdc70c171a3c46efaf7d69637b50358b" target="id-8767f7f3a2ee4bf381858e3575d320f2">
+          <bendpoint startX="758" startY="223" endX="-132" endY="-305"/>
+        </sourceConnection>
+        <child xsi:type="archimate:DiagramObject" id="id-abfc7dc818ac44bf8092e181587884f1" archimateElement="id-b6fd368c799944c2a532278693b7901e">
+          <bounds x="270" y="36" width="155" height="85"/>
+          <sourceConnection xsi:type="archimate:Connection" id="id-f27136f2062944f3834a0baeb50b5ce3" source="id-abfc7dc818ac44bf8092e181587884f1" target="id-f88977b07ed24e768d850ef3cc535585" archimateRelationship="id-b9501066b8ba4e5ba497dc76bb34d370"/>
+        </child>
+        <child xsi:type="archimate:Group" id="id-5138642920ac4574b0be056800996570" name="Curso de Accion" textAlignment="1">
+          <bounds x="12" y="132" width="660" height="264"/>
+          <child xsi:type="archimate:DiagramObject" id="id-b839e2981f0d4cfaa1ade8de347f67cb" targetConnections="id-d1bd4b62bd5344ac95bdfb3263b4eb87" archimateElement="id-3aa956d563cd4f88ac2029f2a9aabfd1">
+            <bounds x="12" y="36" width="192" height="85"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="id-f2dd90ae1f5049079b26fc1c34f70922" targetConnections="id-57513b8ec6a6499d955a1a211982bc01" archimateElement="id-22b69f17bbd74541b3fc9eceb33b3762">
+            <bounds x="456" y="36" width="193" height="85"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="id-f64535e1fe004d109fcd980af4ee4b36" targetConnections="id-ec999d0cef6c413f83a5c909bf427b7c" archimateElement="id-33b24a771d4543868271ab62e35e4f58">
+            <bounds x="216" y="36" width="229" height="85"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="id-c992e194b065426fa02e9ede616e2284" archimateElement="id-e252c91c9e624faa95471ca111b5dd4d">
+            <bounds x="11" y="156" width="193" height="85"/>
+            <sourceConnection xsi:type="archimate:Connection" id="id-d1bd4b62bd5344ac95bdfb3263b4eb87" source="id-c992e194b065426fa02e9ede616e2284" target="id-b839e2981f0d4cfaa1ade8de347f67cb" archimateRelationship="id-fe33d4f26291480dbdb82b3699316880"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="id-c1c8810e26aa4855838d0f3a188fcfac" archimateElement="id-da9c4ccd630a4a5e881723383a50ac26">
+            <bounds x="234" y="156" width="193" height="85"/>
+            <sourceConnection xsi:type="archimate:Connection" id="id-ec999d0cef6c413f83a5c909bf427b7c" source="id-c1c8810e26aa4855838d0f3a188fcfac" target="id-f64535e1fe004d109fcd980af4ee4b36" archimateRelationship="id-6f369045dd25435a846ee471c121af23"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="id-8233d577207144d0a354d4c5a3d1aa46" archimateElement="id-90844b7dee0642d3a2abb39f691fd6e8">
+            <bounds x="456" y="156" width="193" height="85"/>
+            <sourceConnection xsi:type="archimate:Connection" id="id-57513b8ec6a6499d955a1a211982bc01" source="id-8233d577207144d0a354d4c5a3d1aa46" target="id-f2dd90ae1f5049079b26fc1c34f70922" archimateRelationship="id-30d383d329ae4bdcb978971f32a316f1"/>
+          </child>
+        </child>
+        <child xsi:type="archimate:Group" id="id-3e5bfe77ac3349b7abf4c067160d8a53" name="Directivas" textAlignment="1">
+          <bounds x="12" y="420" width="660" height="264"/>
+          <child xsi:type="archimate:DiagramObject" id="id-23ee4d96e2224765b85b689865472359" targetConnections="id-afa1665534d14fc496bedb5ee57ea61b" archimateElement="id-3a4027d1df33498980214ba636154fd8">
+            <bounds x="12" y="38" width="193" height="91"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="id-4e255c5b8aaf4d649f165a8755a27e7c" targetConnections="id-b6376d7f2a2045838e5658998ee37988" archimateElement="id-b63bb9cdd432441999d73059b6903f09">
+            <bounds x="13" y="168" width="192" height="72"/>
+            <sourceConnection xsi:type="archimate:Connection" id="id-afa1665534d14fc496bedb5ee57ea61b" source="id-4e255c5b8aaf4d649f165a8755a27e7c" target="id-23ee4d96e2224765b85b689865472359" archimateRelationship="id-2e1b987fa8f44178a8b4fd37c3bfc38a"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="id-ec204ee4cf2c474a960755d39dd33b91" targetConnections="id-13abbc58d4b2418e95da74015c92a098" archimateElement="id-1638528ffc154005a5cac3633852aecf">
+            <bounds x="228" y="38" width="205" height="91"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="id-7298a72bf67b4dccbc47e35d46fa09e1" archimateElement="id-73c403e1ce3c42bbac329ab7d73798d8">
+            <bounds x="228" y="168" width="204" height="72"/>
+            <sourceConnection xsi:type="archimate:Connection" id="id-13abbc58d4b2418e95da74015c92a098" source="id-7298a72bf67b4dccbc47e35d46fa09e1" target="id-ec204ee4cf2c474a960755d39dd33b91" archimateRelationship="id-8282f0cbccd942c68d3c0b6920566ebe"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="id-cf666dc3fd1642afacefc551e451013a" targetConnections="id-229af520be994b65b43c6a7f204a29c3" archimateElement="id-aaa642c7a17f4d259c2dfc1818b4953b">
+            <bounds x="456" y="38" width="193" height="91"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="id-0976bb8e04e4467187ba2e33a5758504" archimateElement="id-b91f5a157aa141639b0d62f0f48b212a">
+            <bounds x="457" y="168" width="192" height="72"/>
+            <sourceConnection xsi:type="archimate:Connection" id="id-229af520be994b65b43c6a7f204a29c3" source="id-0976bb8e04e4467187ba2e33a5758504" target="id-cf666dc3fd1642afacefc551e451013a" archimateRelationship="id-21b1fc47b9ff41248051a564ce053383"/>
+          </child>
+        </child>
+      </child>
+      <child xsi:type="archimate:Group" id="id-26aa23072ca9401f9401811ef775ec8c" name="Fines" targetConnections="id-75052291179143f8b4a4e572b32be2aa id-72e16c224b084edcb911259685231718" textAlignment="1">
+        <bounds x="1464" y="12" width="699" height="408"/>
+        <child xsi:type="archimate:Group" id="id-157a4e03974d435a97a7ff4d4e3f2f6c" name="Resultados Deseados" textAlignment="1">
+          <bounds x="12" y="132" width="672" height="264"/>
+          <child xsi:type="archimate:DiagramObject" id="id-1a316fd244794946ba60a4fa3ee73ae7" archimateElement="id-d6a958237e8547ba938ea5e567323a81">
+            <bounds x="12" y="156" width="193" height="91"/>
+            <sourceConnection xsi:type="archimate:Connection" id="id-573bf76d81594b3f9a9e85ecc29b4949" source="id-1a316fd244794946ba60a4fa3ee73ae7" target="id-85fcd4c099fb404e81570b1153743ebf" archimateRelationship="id-0f62c78c547d4884b090e44c30e957da"/>
+            <sourceConnection xsi:type="archimate:Connection" id="id-c0c796983ff94564a0155c92a6b5a38e" source="id-1a316fd244794946ba60a4fa3ee73ae7" target="id-242e5a50af084876a99ff056026ff65b" archimateRelationship="id-10b8389364b547c58ee5d0923492139c"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="id-85fcd4c099fb404e81570b1153743ebf" targetConnections="id-573bf76d81594b3f9a9e85ecc29b4949" archimateElement="id-fbf583c3673a4e40b6d80679d30ab941">
+            <bounds x="12" y="36" width="192" height="91"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="id-242e5a50af084876a99ff056026ff65b" targetConnections="id-c0c796983ff94564a0155c92a6b5a38e id-d8d08cef3d724df1b76d04f742f15575" archimateElement="id-9f41f8745afd40468d451fbccaf56af5">
+            <bounds x="216" y="36" width="241" height="91"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="id-018e63437ba34320a61d6d577cc59464" archimateElement="id-57868b3d6649443ba8a19c85f9922585">
+            <bounds x="216" y="156" width="241" height="91"/>
+            <sourceConnection xsi:type="archimate:Connection" id="id-d8d08cef3d724df1b76d04f742f15575" source="id-018e63437ba34320a61d6d577cc59464" target="id-242e5a50af084876a99ff056026ff65b" archimateRelationship="id-14d2be0c8ea44b3f8ce50c66e7cc4ad6"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="id-15af5db77d2849c6972a5057482e0898" targetConnections="id-15fb89d3730a45ff90e59fa0fd2983a1" archimateElement="id-0a0252c5b7024ba89c6ea16d40ffbab3">
+            <bounds x="468" y="36" width="192" height="91"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="id-01885e6e952d4228bf4eeae844e6bdc3" archimateElement="id-1f21c626532041a79d0d7367bc6fdcde">
+            <bounds x="468" y="156" width="193" height="91"/>
+            <sourceConnection xsi:type="archimate:Connection" id="id-15fb89d3730a45ff90e59fa0fd2983a1" source="id-01885e6e952d4228bf4eeae844e6bdc3" target="id-15af5db77d2849c6972a5057482e0898" archimateRelationship="id-0f347a9593544cd391e3764bdcb35814"/>
+          </child>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="id-f88977b07ed24e768d850ef3cc535585" targetConnections="id-f27136f2062944f3834a0baeb50b5ce3" archimateElement="id-1be89ad339264e0fbf500009f5abfcec">
+          <bounds x="261" y="36" width="173" height="84"/>
+        </child>
+      </child>
+      <child xsi:type="archimate:Group" id="id-8767f7f3a2ee4bf381858e3575d320f2" name="Evaluacion" targetConnections="id-c35080dc52b04ad9912fb2ab9c490cb8 id-8549ea3c249a4d05a0d0d9043d04f324" textAlignment="1">
+        <bounds x="1728" y="756" width="435" height="276"/>
+        <sourceConnection id="id-72e16c224b084edcb911259685231718" source="id-8767f7f3a2ee4bf381858e3575d320f2" target="id-26aa23072ca9401f9401811ef775ec8c"/>
+        <child xsi:type="archimate:DiagramObject" id="id-7af22ebb2df8491e9fd8110823cbde9c" archimateElement="id-e7fe415860fb49dd826f179191c5e8ef">
+          <bounds x="24" y="48" width="181" height="86"/>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="id-09aa1d44c38f47afbd1149fa1b822968" archimateElement="id-64ea961166b24afba8497008c15270ab">
+          <bounds x="240" y="156" width="169" height="86"/>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="id-847331c12bed4a308acc82a3a3cdb249" archimateElement="id-da3e2faca428427ea529c9ea111fa345">
+          <bounds x="240" y="48" width="169" height="86"/>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="id-570e092b1ab74f49a2f807cff5fd0733" archimateElement="id-264bd41e9ca240d095df1b67a1f411d3">
+          <bounds x="24" y="156" width="181" height="86"/>
+        </child>
+      </child>
+      <child xsi:type="archimate:Group" id="id-e8f692071b3043b883e8387c884b1385" name="Influencias" targetConnections="id-5d43a7f931af4034b3127d3b6ec471c8" textAlignment="1">
+        <bounds x="706" y="756" width="687" height="468"/>
+        <sourceConnection id="id-8549ea3c249a4d05a0d0d9043d04f324" source="id-e8f692071b3043b883e8387c884b1385" target="id-8767f7f3a2ee4bf381858e3575d320f2"/>
+        <child xsi:type="archimate:Group" id="id-7732225c3e1c4e038cd5ccfbaa2da1a1" name="Externas" textAlignment="1">
+          <bounds x="12" y="36" width="660" height="144"/>
+          <child xsi:type="archimate:DiagramObject" id="id-2b68004c7670474ea4bf636cff3c0b56" archimateElement="id-13a8f458e3b146f2abb0d13e682fc2cf">
+            <bounds x="12" y="36" width="193" height="85"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="id-7fe7f1e650b64c74b8bf7da8bed1c7f2" archimateElement="id-47a40eccea7344ccb4866cfe51ca8fa4">
+            <bounds x="228" y="36" width="205" height="85"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="id-2ebe0da1980a49918e431c01f60c78c1" archimateElement="id-7b058733f2b74eaf88518e425c598145">
+            <bounds x="456" y="36" width="193" height="85"/>
+          </child>
+        </child>
+        <child xsi:type="archimate:Group" id="id-345498727f3f42df9fcfb89c33798605" name="Internas" textAlignment="1">
+          <bounds x="12" y="204" width="660" height="240"/>
+          <sourceConnection id="id-5d43a7f931af4034b3127d3b6ec471c8" source="id-345498727f3f42df9fcfb89c33798605" target="id-e8f692071b3043b883e8387c884b1385"/>
+          <child xsi:type="archimate:DiagramObject" id="id-b6a614f3fc004ecbbb39a0908f5052a1" archimateElement="id-2c85c6aca4ab468aa22d172fa2b46839">
+            <bounds x="12" y="36" width="181" height="85"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="id-5aaa8a2b52f349099a67e0cce53492e4" archimateElement="id-5d2b740faeb347ff98ceade2e6c06616">
+            <bounds x="240" y="36" width="181" height="85"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="id-bda508763cac4397bda312d3443e501e" archimateElement="id-319ced9a066b412c85cc6cc50ae202b5">
+            <bounds x="456" y="36" width="181" height="85"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="id-a252c5c2203b4db3872b8a8170b88e3e" archimateElement="id-1d2d2c33e1f9460daafc042ffa70e7f7">
+            <bounds x="240" y="132" width="181" height="85"/>
+          </child>
+        </child>
+      </child>
+      <child xsi:type="archimate:Group" id="id-7b3f3aa8cfae4893a1d5a144586ab2f2" name="Marcadores de Posicion" textAlignment="1">
+        <bounds x="204" y="12" width="264" height="696"/>
+        <sourceConnection id="id-ef2037d8859544b78ca937ec8bec2630" source="id-7b3f3aa8cfae4893a1d5a144586ab2f2" target="id-bdc70c171a3c46efaf7d69637b50358b"/>
+        <child xsi:type="archimate:DiagramObject" id="id-727eb4fb9d494b66b4c618204a670e10" archimateElement="id-55e0ed4d800749eaab729ec6b5113696">
+          <bounds x="24" y="36" width="216" height="48"/>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="id-ccca297d519e4197bc5c0fd8ead940f2" archimateElement="id-a6a4ccc38c2c4d6ba11030bf19e395dc">
+          <bounds x="24" y="300" width="216" height="84"/>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="id-209870abf4b04881a730745b038a3c0b" archimateElement="id-6cacbf95a3c34a4c851a3f6784aaefb1">
+          <bounds x="24" y="588" width="216" height="55"/>
+          <sourceConnection xsi:type="archimate:Connection" id="id-b6376d7f2a2045838e5658998ee37988" source="id-209870abf4b04881a730745b038a3c0b" target="id-4e255c5b8aaf4d649f165a8755a27e7c" archimateRelationship="id-7252831a5b3c443c8f4028a93b536896"/>
+        </child>
+      </child>
+    </element>
+  </folder>
+</archimate:model>
